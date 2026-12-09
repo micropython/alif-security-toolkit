@@ -1073,6 +1073,8 @@ def command_line_mode(isp, cli_option, cli_params=None, verbose=False):
         "devenquiry": (get_enquiry_action, "Device enquiry   "),
         "getmramdata": (get_mram_read_offset, "Get MRAM <offset>"),
         "getotpread": (get_otp_read_offset, "Get OTP  <offset>"),
+        "hardmaintenance": (maintenance_mode, "Enter hard maintenance mode"),
+        "softmaintenance": (soft_maintenance_mode, "Enter soft maintenance mode"),
     }
 
     # --- list mode: tokens from argparse ---
